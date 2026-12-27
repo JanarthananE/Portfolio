@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08111f">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Janarthanan — IT Infrastructure, Systems Administration, Networking and Technology Operations.">
-<title>Janarthanan | IT Infrastructure & Technology</title>
+<title>Janarthanan E | IT Professional & System Administrator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -24,13 +24,39 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#8194a9;font-size:.
 @media(max-width:900px){.hero{gap:20px;grid-template-columns:1.1fr .9fr}.hero-visual{min-height:430px}.skills-grid,.projects-grid{grid-template-columns:repeat(2,1fr)}.section-top{align-items:flex-start;flex-direction:column}.contact-panel{padding:36px}.contact-mark{display:none}}
 @media(max-width:650px){.wrap{width:calc(100% - 32px)}nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:#0b1728;padding:18px 24px 24px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.hero{min-height:auto;grid-template-columns:1fr;padding:125px 0 90px;gap:15px}.hero-visual{min-height:450px;grid-row:1}.hero-copy{grid-row:2}h1{font-size:clamp(3.2rem,14vw,5rem)}.tag-one{left:0}.tag-two{right:0}.scroll-hint{display:none}section{padding:78px 0}.about-grid{grid-template-columns:1fr}.skills-grid,.projects-grid{grid-template-columns:1fr}.experience:before{left:7px}.job{grid-template-columns:1fr;gap:9px;padding-left:30px;padding-bottom:22px}.job:before{left:1px}.job-date{text-align:left}.job-content{padding:20px}.contact-panel{align-items:flex-start;flex-direction:column;padding:28px}.footer-inner{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Minimal Corporate theme */
+:root{--bg:#fff;--surface:#fff;--surface2:#f7f8fa;--text:#17243b;--muted:#5f6b7d;--line:#e3e7ed;--mint:#c58b16;--blue:#17243b;--gold:#c58b16;--max:1160px}
+body{background:#fff;color:var(--text);font-family:"DM Sans",Arial,sans-serif}
+body:before{display:none}.noise{display:none}
+header.scrolled{background:#ffffffed;border-color:#e3e7ed}
+.logo b,.navlinks a:hover,.navlinks a.active,.section-no,.kicker,.job-date,.project-type{color:#b77d08}
+.kicker:before{background:#c58b16}
+.gradient{background:linear-gradient(100deg,#bd8210,#e0b34b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border-color:#d8dde5;color:#17243b;background:#fff}.btn.primary{background:#17243b;color:#fff;border-color:#17243b}.btn.primary:hover{background:#293b59}
+.hero{min-height:790px;padding-top:125px}
+.hero-visual{min-height:510px}.portrait-frame{background:linear-gradient(145deg,#c58b16,#f0d58f);box-shadow:0 25px 65px #17243b20;animation:none}
+.portrait-frame:before{background:#fff}.portrait{border-radius:180px 180px 22px 22px}
+.orbit{border-color:#c58b1620;animation:none}.orbit:before,.orbit:after{border-color:#c58b1618}.orbit-dot{background:#c58b16;box-shadow:none}
+.image-glow{background:#c58b16;opacity:.08}.float-tag{background:#fff;border-color:#e3e7ed;color:#17243b;box-shadow:0 12px 30px #17243b12;animation:none}.float-tag strong{color:#b77d08}
+.glass,.skill-card,.job-content,.project,.stack-strip{background:#fff;border-color:#e3e7ed;box-shadow:0 8px 25px #17243b08}
+.glass:after{background:#c58b1610}.stat{background:#f8f9fb;border-color:#e3e7ed}.stat strong{color:#b77d08}
+.skill-card:hover,.project:hover{background:#fff;border-color:#d3a33d;box-shadow:0 18px 40px #17243b12}
+.skill-icon{background:#fbf4e6;color:#a97000}.stack-strip span{background:#f1f3f6;color:#354258}
+.experience:before{background:linear-gradient(#c58b16,#e8d7b4,transparent)}.job:before{border-color:#c58b16;background:#fff;box-shadow:none}.job-company{color:#a97000}
+.project-art{background:linear-gradient(135deg,#f7f4ed,#e9edf2)}.project-art:before,.project-art:after{border-color:#c58b1640;animation:none}.project-symbol{color:#b77d08;text-shadow:none}
+.contact-panel{background:linear-gradient(120deg,#17243b,#273752);border-color:#17243b;color:#fff}.contact-panel p{color:#d5dce7}.contact-mark{color:#e4bd6a}
+footer{border-color:#e3e7ed;color:#657186}
+.reveal{opacity:1;transform:none;transition:none}.delay-1,.delay-2,.delay-3{transition-delay:0s}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body><div class="noise"></div>
 <header id="header"><nav class="wrap"><a class="logo" href="#">JANARTHANAN<b>.</b></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
 <main>
 <div class="wrap hero">
-<div class="hero-copy"><div class="kicker">IT Infrastructure · Systems · Technology</div><h1>Technology<br>that works.<br><span class="gradient">People who deliver.</span></h1><p class="hero-desc">I’m Janarthanan — an IT infrastructure and systems professional with 15+ years of experience supporting business-critical environments, leading technical operations and building reliable technology services.</p><div class="actions"><a class="btn primary" href="#experience">Explore my journey <span class="arrow">↗</span></a><a class="btn" href="https://github.com/JanarthananE" target="_blank" rel="noopener">GitHub profile ↗</a></div></div>
+<div class="hero-copy"><div class="kicker">IT Infrastructure · Systems · Technology</div><h1>Janarthanan E<br><span class="gradient">IT Professional</span><br>& System Administrator</h1><p class="hero-desc">IT professional with 15+ years of experience across systems administration, networking, infrastructure deployment and technology operations in hospitality, financial services and corporate environments.</p><div class="actions"><a class="btn primary" href="#experience">View professional projects <span class="arrow">↗</span></a><a class="btn" href="https://github.com/JanarthananE" target="_blank" rel="noopener">GitHub profile ↗</a></div></div>
 <div class="hero-visual"><div class="image-glow"></div><div class="orbit"><i class="orbit-dot"></i></div><div class="portrait-frame"><img class="portrait" src="./assets/janarthanan-profile.jpg?v=3" alt="Professional portrait of Janarthanan"></div><div class="float-tag tag-one"><strong>15+ years</strong>IT experience</div><div class="float-tag tag-two"><strong>Infrastructure</strong>Networks · Systems · Support</div></div>
 <div class="scroll-hint">Scroll to explore</div>
 </div>
@@ -49,9 +75,9 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:#8194a9;font-size:.
 <article class="job reveal"><div class="job-date">Corporate projects</div><div class="job-content"><h3>Infrastructure Deployment & Technical Coordination</h3><div class="job-company">The Executive Centre – Maga Project · World Trade Center Colombo</div><p>Contributed to IT infrastructure preparation, deployment activities and technology readiness for corporate environments.</p></div></article>
 </div></div></section>
 <section id="projects"><div class="wrap"><div class="section-top reveal"><div><div class="section-no">04 / PROJECT HIGHLIGHTS</div><h2 class="section-title">Technology in action.</h2></div><p class="section-intro">A selection of work themes reflecting infrastructure delivery, hospitality systems and dependable IT operations.</p></div><div class="projects-grid">
-<article class="project reveal"><div class="project-art"><div class="project-symbol">⌂</div></div><div class="project-body"><div class="project-type">Hospitality systems</div><h3>Hotel PMS & IT operations</h3><p>Supporting hotel property-management systems, infrastructure readiness and operational technology, including FX IDS PMS experience at Stone Hotels Maldives.</p></div></article>
-<article class="project reveal delay-1"><div class="project-art"><div class="project-symbol">⌘</div></div><div class="project-body"><div class="project-type">Infrastructure deployment</div><h3>Corporate IT readiness</h3><p>Infrastructure preparation and technical coordination for The Executive Centre Maga Project and World Trade Center Colombo.</p></div></article>
-<article class="project reveal delay-2"><div class="project-art"><div class="project-symbol">◎</div></div><div class="project-body"><div class="project-type">Service operations</div><h3>Multi-branch IT support</h3><p>Coordinating technology support across a financial-services branch environment, with a focus on service continuity and user experience.</p></div></article>
+<article class="project reveal"><div class="project-art"><div class="project-symbol">⌂</div></div><div class="project-body"><div class="project-type">Hospitality · 2023</div><h3>Stone Hotels Maldives — Infrastructure Readiness</h3><p>Pre-opening IT infrastructure planning and implementation support for a hospitality environment, including operational technology readiness.</p></div></article>
+<article class="project reveal delay-1"><div class="project-art"><div class="project-symbol">⌘</div></div><div class="project-body"><div class="project-type">Hospitality systems · 2023</div><h3>FX IDS PMS — Implementation Exposure</h3><p>Professional exposure to FX IDS PMS in the Stone Hotels Maldives environment. Exact implementation scope is intentionally not overstated.</p></div></article>
+<article class="project reveal delay-2"><div class="project-art"><div class="project-symbol">◎</div></div><div class="project-body"><div class="project-type">Financial services · 2021–2023</div><h3>HNB Finance — Multi-Branch IT Support</h3><p>Supported eight branches with secure connectivity, Cisco networking, Windows endpoint deployments, financial applications and osTicket incident tracking.</p></div></article>
 </div></div></section>
 <section id="contact"><div class="wrap"><div class="contact-panel reveal"><div><div class="section-no">05 / LET’S CONNECT</div><h2>Let’s make technology<br>work better.</h2><p>Open to connecting about IT infrastructure, systems administration, networking and technology operations opportunities.</p><div class="contact-links"><a class="btn primary" href="https://github.com/JanarthananE" target="_blank" rel="noopener">Connect on GitHub ↗</a><a class="btn" href="https://github.com/JanarthananE/Portfolio" target="_blank" rel="noopener">View portfolio source</a></div></div><div class="contact-mark">✳</div></div></div></section>
 </main><footer><div class="wrap footer-inner"><span>© <span id="year"></span> Janarthanan. All rights reserved.</span><span>Designed with purpose · Built with HTML, CSS & JavaScript</span></div></footer>
